@@ -6,4 +6,4 @@ workers_dev = true
 [[d1_databases]]
 binding = "DB"
 database_name = "meimeisg"
-database_id = "PASTE_YOUR_D1_DATABASE_ID"
+database_id = "bb535b67-4c5c-4ebe-b7ad-9ffa67732e00"
