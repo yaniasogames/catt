@@ -1,0 +1,9 @@
+name = "meimeisg"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "meimeisg"
+database_id = "PASTE_YOUR_D1_DATABASE_ID"
