@@ -1,8 +1,0 @@
-{
-  "name": "catt",
-  "main": "worker_nube.js",
-  "compatibility_date": "2026-12-01",
-  "d1_databases": [
-    { "binding": "DB", "database_name": "juego", "database_id": "50a8b02d-f342-401e-ad1d-7555b2091d23" }
-  ]
-}
